@@ -226,21 +226,21 @@
 
 .academic-details-container {
   padding-left: 100px;
-  padding-top: 40px;
-  padding-bottom: 0px;
+  padding-top: 15px;
+  padding-bottom: 0px;  
+  margin-bottom: 0px; 
 }
-
 .academic-entry {
   display: grid;
   grid-template-columns: 80px 1fr;
   gap: 2px;
   align-items: start;
-  margin-bottom: 50px;
+  margin-bottom: 20px;
 }
 .academic-degree {
   font-family: century gothic, sans-serif;
   font-weight: 700;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
   font-size: 29px;
 }
 
@@ -248,7 +248,7 @@
 .academic-school {
   color: var(--subtle);
   font-size: 20px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
   font-style: normal;
 }
 

@@ -126,7 +126,7 @@ function AcademicSection() {
           school="University of the Assumption – Unisite Subd., Del Pilar, City of San Fernando, Pampanga , Philippines"
         />
         <AcademicEntry
-          degree="Senior High School – STEM Strand"
+          degree="Senior High School:  STEM Strand"
           school="San Luis National High School - Sto. Tomas, San Luis, Pampanga, Philippines"
         />
       </div>
