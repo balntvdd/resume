@@ -1,0 +1,237 @@
+
+.main-sidebar {
+  width: 320px;
+  min-width: 320px;
+  background: var(--nav-bg);
+  background-color: #094D73;
+  color: #fff;
+  padding-top: 30px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.avatar-container {
+  width: 100%;
+  display:flex;
+  justify-content:center;
+}
+.profile-image {
+  width: 255px;
+  height: 255px;
+  object-fit: cover;
+}
+
+.full-name-block {
+  margin-top: 6px;
+  padding-left: 6px;
+  padding-bottom: 6px;
+}
+.name-part-one{
+  font-family: century gothic, sans-serif;
+  font-weight:700;
+  font-size: 38px;
+  line-height: 0.95;
+  padding-bottom: 10px;
+  padding-left: 30px;
+}
+
+/*TOP */
+:root{
+  --nav-bg: #095b8a;     
+  --highlight: #075067;          
+  --subtle: #575757;
+  --divider: #e0e0e0;
+  --background: #ffffff;
+}
+.portfolio-layout {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  display: flex;
+  background: var(--background);
+  box-shadow: none;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+
+/*=----*/
+
+
+/*WORKK*/
+.work-entry {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+  align-items: start;
+}
+.work-period {
+  font-size: 20px;
+  padding-top: 5px;
+}
+.work-title {
+  font-family: century gothic, sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  margin-bottom: 4px;
+  padding-left: 60px;
+}
+.work-company {
+  font-style: italic;
+  margin-bottom: 8px;
+  font-size: 20px;
+  padding-top: 10px;
+  padding-left: 60px;
+}
+.work-responsibilities {
+  margin: 0;
+  padding-left: 18px;
+  color: #333;
+  font-size: 20px;
+  line-height: 1.6;
+  padding-left: 80px;
+}
+.work-responsibilities li {
+  margin-bottom: 8px;
+}
+
+/*-------*/
+.name-part-two{
+  font-family: century gothic, sans-serif;
+  font-weight:700;
+  font-size: 38px;
+  line-height: 0.95;
+  margin-top: 10px;
+  padding-left: 30px;
+}
+
+.sidebar-section {
+  background: transparent;
+  padding-top: 6px;
+  padding-top: 16px;
+}
+
+.section-title {
+  color: rgba(255,255,255,0.95);
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  font-size: 30px;
+  letter-spacing: 0.2px;
+  padding-left: 30px;
+  padding-top: 3px;
+}
+
+.contact-heading, 
+.skills-heading-container {
+  margin-bottom: 6px;
+  background-color: #003049;
+  padding: 2px;
+}
+
+.info-item {
+  margin-bottom: 3px;
+  color: rgba(255,255,255,0.95);
+  font-size: 20px;
+  padding-left: 30px;
+  padding-top: 10px;
+}
+.info-item .info-label {
+  font-weight: 800;
+  color: rgba(255,255,255,0.95);
+  font-style: bold;
+  font-size: 20px;
+  margin-bottom: 4px;
+  opacity: 0.95;
+}
+.info-item .info-value {
+  font-weight: 400;
+  color: rgba(255,255,255,0.92);
+  font-size: 20px;
+  margin-top: 1px;
+}
+
+.dev-skills-list {
+  list-style: none;
+  margin: 0;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 10px;
+}
+.dev-skills-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: rgba(255,255,255,0.95);
+  line-height: 1.25;
+}
+.dev-skills-list li:before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+
+.main-content-area {
+  flex: 1;
+  padding: 30px 40px;
+  box-sizing: border-box;
+}
+
+
+.about-text {
+  margin: 0;
+  font-size: 20px;
+  color: #000000;
+  line-height: 1.6;
+  max-width: 100%;
+  font-weight: 400;
+  padding-bottom: 0;
+}
+
+.content-section {
+  margin-top: 22px;
+  padding-top: 18px;
+}
+
+.content-heading {
+  color: var(--highlight);
+  font-family: century gothic, sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  margin: 0 0 14px 0;
+  padding: 6px;
+  border-top: 3px solid var(--divider);
+  border-bottom: 3px solid var(--divider);
+}
+
+.academic-details-container {
+  padding-left: 100px;
+}
+.academic-entry {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-bottom: 50px;
+}
+.academic-degree {
+  font-family: century gothic, sans-serif;
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-size: 29px;
+}
+.academic-school {
+  color: var(--subtle);
+  font-size: 20px;
+  margin-bottom: 6px;
+  font-style: normal;
+}
+
