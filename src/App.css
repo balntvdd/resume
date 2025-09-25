@@ -12,6 +12,7 @@
   gap: 18px;
 }
 
+
 .avatar-container {
   width: 100%;
   display:flex;
@@ -37,14 +38,17 @@
   padding-left: 30px;
 }
 
+
+
 /*TOP */
 :root{
   --nav-bg: #095b8a;     
   --highlight: #075067;          
   --subtle: #575757;
-  --divider: #e0e0e0;
+  --divider: #dadada;
   --background: #ffffff;
 }
+
 .portfolio-layout {
   width: 100%;
   max-width: 100%;
@@ -55,6 +59,7 @@
   border-radius: 0;
   overflow: hidden;
 }
+
 
 
 /*=----*/
@@ -110,8 +115,8 @@
 
 .sidebar-section {
   background: transparent;
-  padding-top: 6px;
-  padding-top: 16px;
+  padding-top: 20x;
+  padding-top: 20px;
 }
 
 .section-title {
@@ -126,20 +131,20 @@
 
 .contact-heading, 
 .skills-heading-container {
-  margin-bottom: 6px;
+  margin-bottom: 2px;
   background-color: #003049;
-  padding: 2px;
+  padding: 5px;
 }
 
 .info-item {
   margin-bottom: 3px;
-  color: rgba(255,255,255,0.95);
-  font-size: 20px;
+  color: rgba(238, 238, 238, 0.95);
+  font-size: 25px;
   padding-left: 30px;
   padding-top: 10px;
 }
 .info-item .info-label {
-  font-weight: 800;
+  font-weight: 700;
   color: rgba(255,255,255,0.95);
   font-style: bold;
   font-size: 20px;
@@ -168,6 +173,8 @@
   color: rgba(255,255,255,0.95);
   line-height: 1.25;
 }
+
+
 .dev-skills-list li:before {
   content: '';
   width: 6px;
@@ -190,7 +197,7 @@
   margin: 0;
   font-size: 20px;
   color: #000000;
-  line-height: 1.6;
+  line-height: 1.9;
   max-width: 100%;
   font-weight: 400;
   padding-bottom: 0;
@@ -200,6 +207,8 @@
   margin-top: 22px;
   padding-top: 18px;
 }
+
+
 
 .content-heading {
   color: var(--highlight);
@@ -215,10 +224,11 @@
 .academic-details-container {
   padding-left: 100px;
 }
+
 .academic-entry {
   display: grid;
   grid-template-columns: 80px 1fr;
-  gap: 12px;
+  gap: 13px;
   align-items: start;
   margin-bottom: 50px;
 }
@@ -228,6 +238,8 @@
   margin-bottom: 15px;
   font-size: 29px;
 }
+
+
 .academic-school {
   color: var(--subtle);
   font-size: 20px;

@@ -1,23 +1,26 @@
-import React from "react";
 import "./App.css";
 
-// --- Sidebar Components ---
+
+
+// Sidebar Components 
 function ProfilePicture() {
   return (
-    <div className="avatar-container">
+  
+  <div className="avatar-container">
       <img src="profile.jpg" alt="Profile" className="profile-image" />
     </div>
   );
 }
 
 function DeveloperName() {
-  return (
+   return (
     <div className="full-name-block">
       <div className="name-part-one">Baltazar</div>
       <div className="name-part-two">Natividad</div>
     </div>
   );
 }
+ 
 
 function ContactDetails() {
   return (
@@ -25,6 +28,7 @@ function ContactDetails() {
       <div className="contact-heading">
         <h3 className="section-title">Contact</h3>
       </div>
+
       <div className="info-item">
         <div className="info-label">Address</div>
         <div className="info-value">San Luis Pampanga</div>
@@ -40,6 +44,8 @@ function ContactDetails() {
     </div>
   );
 }
+
+
 
 function TechSkills() {
   return (
@@ -58,6 +64,9 @@ function TechSkills() {
   );
 }
 
+
+
+
 function Sidebar() {
   return (
     <aside className="main-sidebar">
@@ -69,7 +78,10 @@ function Sidebar() {
   );
 }
 
-// --- Main Content Components ---
+
+
+
+//Main Content Component description
 function AboutMe() {
   return (
     <section className="about-section">
@@ -84,6 +96,9 @@ function AboutMe() {
   );
 }
 
+
+
+
 function AcademicEntry({ degree, school, date }) {
   return (
     <div className="academic-entry">
@@ -96,6 +111,10 @@ function AcademicEntry({ degree, school, date }) {
     </div>
   );
 }
+
+
+
+
 
 function AcademicSection() {
   return (
@@ -137,7 +156,7 @@ function WorkExperience() {
     <section className="content-section">
       <h2 className="content-heading">Experience</h2>
       <WorkEntry
-        fromTo="2029 - Present"
+        fromTo="2030 - Present"
         title="Web Developer"
         company="House of I.T, Clark Freeport, Mabalacat 2023, Pampanga, Philippines"
         bullets={[
@@ -147,9 +166,11 @@ function WorkExperience() {
           "Optimized website performance, SEO, and accessibility to improve user experience and visibility.",
           "Collaborated closely with clients and internal teams to deliver customized digital solutions.",
         ]}
+
+
       />
       <WorkEntry
-        fromTo="2027 - 2029"
+        fromTo="2027 - 2030"
 title="Associate Web Developer"
 company="House of I.T, Clark Freeport, Mabalacat 2023, Pampanga, Philippines"
 bullets={[
@@ -157,6 +178,8 @@ bullets={[
   "Translated UI/UX wireframes into clean, functional, and mobile-friendly interfaces using HTML, CSS, JavaScript, and React.",
   "Assisted in backend development and database management tasks with PHP and MySQL, ensuring secure and efficient systems.",
 ]}
+
+
       />
       <WorkEntry
         fromTo="2026 - 2027"
@@ -190,5 +213,7 @@ function App() {
     </div>
   );
 }
+
+
 
 export default App;
