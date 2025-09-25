@@ -25,9 +25,9 @@
 }
 
 .full-name-block {
-  margin-top: 6px;
-  padding-left: 6px;
-  padding-bottom: 6px;
+  margin-top: 1px;
+  padding-left: 2px;
+  padding-bottom: 12px;
 }
 .name-part-one{
   font-family: century gothic, sans-serif;
@@ -132,8 +132,9 @@
 .contact-heading, 
 .skills-heading-container {
   margin-bottom: 2px;
-  background-color: #003049;
-  padding: 5px;
+  background-color: #003552;
+  padding: 1px;
+  padding-top: 11px;
 }
 
 .info-item {
@@ -150,10 +151,11 @@
   font-size: 20px;
   margin-bottom: 4px;
   opacity: 0.95;
+  margin-top: 4px;
+  padding-top: 8px;
 }
 .info-item .info-value {
-  font-weight: 400;
-  color: rgba(255,255,255,0.92);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 20px;
   margin-top: 1px;
 }
@@ -172,6 +174,7 @@
   font-size: 20px;
   color: rgba(255,255,255,0.95);
   line-height: 1.25;
+  font-weight: 100;
 }
 
 
@@ -223,12 +226,14 @@
 
 .academic-details-container {
   padding-left: 100px;
+  padding-top: 40px;
+  padding-bottom: 0px;
 }
 
 .academic-entry {
   display: grid;
   grid-template-columns: 80px 1fr;
-  gap: 13px;
+  gap: 2px;
   align-items: start;
   margin-bottom: 50px;
 }
